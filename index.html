@@ -1,86 +1,55 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DevOps Portfolio</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <header>
-      <nav>
-        <h1>DevOps Portfolio</h1>
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li><a href="#login">Login</a></li>
-          <li><a href="#payment">Payment</a></li>
-        </ul>
-      </nav>
-    </header>
-
-    <section id="about">
-      <h2>About Me</h2>
-      <p>
-        I am a DevOps enthusiast with experience in CI/CD, automation, and cloud
-        infrastructure...
-      </p>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DevOps learning portfolio: practical cloud, automation and delivery projects.">
+  <title>DevOps Portfolio | Sonali Gupta</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <nav aria-label="Main navigation" class="wrap">
+      <a class="brand" href="#main">DevOps Portfolio</a>
+      <ul><li><a href="#projects">Projects</a></li><li><a href="#roadmap">Roadmap</a></li><li><a href="#contact">Contact</a></li></ul>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="intro">
+      <p class="eyebrow">CLOUD · AUTOMATION · DELIVERY</p>
+      <h1 id="intro">Building practical DevOps skills.</h1>
+      <p>I'm Sonali Gupta. This portfolio documents my hands-on learning in cloud infrastructure, CI/CD and application operations. It distinguishes working projects from planned labs.</p>
+      <a class="button" href="#projects">Explore projects</a>
     </section>
-
-    <section id="projects">
-      <h2>My Projects</h2>
-      <div class="project">
-        <h3>Project 1: CI/CD Pipeline</h3>
-        <p>Description of CI/CD pipeline project.</p>
+    <section id="projects" aria-labelledby="project-title">
+      <h2 id="project-title">Project inventory</h2>
+      <div class="cards">
+        <article>
+          <p class="status">Repository available · validation pending</p>
+          <h3>WeatherIQ</h3>
+          <p>Weather application and API integration project. See the repository for implementation details; live availability and deployment are not asserted here.</p>
+          <a href="https://github.com/m-sonaligupta/Weather-API-Project">View source code</a>
+        </article>
+        <article>
+          <p class="status">In development</p>
+          <h3>DevOps portfolio</h3>
+          <p>Static website with an emphasis on safe design, reproducible documentation and automated checks.</p>
+          <a href="https://github.com/m-sonaligupta/devops-portfolio/tree/devops-portfolio-v2">View development branch</a>
+        </article>
       </div>
-      <div class="project">
-        <h3>Project 2: Kubernetes Cluster Setup</h3>
-        <p>Description of Kubernetes cluster setup project.</p>
-      </div>
     </section>
-
-    <section id="contact">
-      <h2>Contact Me</h2>
-      <form id="contact-form">
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name" required />
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" required />
-        <label for="message">Message:</label>
-        <textarea id="message" name="message" required></textarea>
-        <button type="submit">Send</button>
-      </form>
+    <section id="roadmap" aria-labelledby="roadmap-title">
+      <h2 id="roadmap-title">Learning roadmap</h2>
+      <p>Planned labs, not claims of completed production work.</p>
+      <ul class="roadmap"><li>Linux, Git and reproducible environments</li><li>Docker and containerised application delivery</li><li>AWS infrastructure and cost-aware cleanup</li><li>CI/CD, logging, monitoring and incident documentation</li></ul>
     </section>
-
-    <section id="login">
-      <h2>Login</h2>
-      <form id="login-form">
-        <label for="username">Username:</label>
-        <input type="text" id="username" name="username" required />
-        <label for="password">Password:</label>
-        <input type="password" id="password" name="password" required />
-        <button type="submit">Login</button>
-      </form>
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Connect</h2>
+      <p>Explore my public repositories and use the contact options on my GitHub profile. This site does not collect credentials, payment details or contact submissions.</p>
+      <a class="button secondary" href="https://github.com/m-sonaligupta">GitHub profile</a>
     </section>
-
-    <section id="payment">
-      <h2>Demo Payment Gateway</h2>
-      <form id="payment-form">
-        <label for="card-number">Card Number:</label>
-        <input type="text" id="card-number" name="card-number" required />
-        <label for="expiry-date">Expiry Date:</label>
-        <input type="text" id="expiry-date" name="expiry-date" required />
-        <label for="cvv">CVV:</label>
-        <input type="text" id="cvv" name="cvv" required />
-        <button type="submit">Pay Now</button>
-      </form>
-    </section>
-
-    <footer>
-      <p>&copy; 2024 DevOps Portfolio</p>
-    </footer>
-
-    <script src="js/main.js"></script>
-  </body>
+  </main>
+  <footer><div class="wrap">Sonali Gupta · DevOps learning portfolio</div></footer>
+</body>
 </html>
